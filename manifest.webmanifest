@@ -1,0 +1,18 @@
+{
+  "id": "./",
+  "name": "Carnet de Rouille",
+  "short_name": "Rouille",
+  "description": "Carnet d'urbex : spots, carte swisstopo annotée, matos et succès.",
+  "lang": "fr",
+  "start_url": "./#carnet",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ece2cb",
+  "theme_color": "#ece2cb",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

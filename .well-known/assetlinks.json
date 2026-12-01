@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.jaykkz.twa",
+        "sha256_cert_fingerprints": ["02:A4:9E:B8:80:68:08:B3:A2:5C:22:FD:5E:94:A9:C9:FA:0D:8B:6C:AB:B8:62:6E:5D:87:DE:CC:49:46:82:9F"]
+      }
+    }]
